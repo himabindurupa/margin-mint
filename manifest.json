@@ -1,0 +1,7 @@
+Got it, let's keep it simple. Copy and paste this exact code into that box:
+{
+"name": "Margin Mint",
+"short_name": "Margin Mint",
+"start_url": "/margin-mint/",
+"display": "standalone"
+}
